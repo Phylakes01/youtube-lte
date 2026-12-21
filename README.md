@@ -1,7 +1,7 @@
 # YouTube LTE
 
-**v5.1** · Android 6.0+ · 82 KiB
+**v5.2** · Android 6.0+ · 94 KiB
 
-[Download YouTube LTE v5.1 for Android](https://github.com/Phylakes01/youtube-lte/releases/download/v5.1/YouTube-LTE-v5.1.apk) · [All versions](https://github.com/Phylakes01/youtube-lte/releases)
+[Download YouTube LTE v5.2 for Android](https://github.com/Phylakes01/youtube-lte/releases/download/v5.2/YouTube-LTE-v5.2.apk) · [All versions](https://github.com/Phylakes01/youtube-lte/releases)
 
-Independent app. Video playback stays in Video details and requires a compatible Android System WebView.
+Independent app with in-app search, scroll lock and a mini-player. Playback requires a compatible Android System WebView.
